@@ -8,6 +8,8 @@ Scores how well a resume fits a job description, lists the **required and nice-t
 
 > Built to answer a practical question during my own job search: *which roles should I apply to first, and what should I add to my resume for each one?*
 
+![App screenshot](docs/app_screenshot.png)
+
 ## Example
 
 ```
