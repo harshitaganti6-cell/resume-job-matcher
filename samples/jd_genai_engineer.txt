@@ -1,0 +1,16 @@
+Generative AI Engineer
+
+Join our team building LLM-powered assistants for enterprise customers.
+
+What you'll need:
+- 2+ years building applications with LLMs and prompt engineering
+- Hands-on experience with RAG pipelines, embeddings and vector databases
+- Strong Python; experience with LangChain or LlamaIndex
+- Experience with Transformers / Hugging Face
+- Cloud experience on GCP or AWS
+- Building REST APIs with FastAPI
+
+Bonus:
+- PyTorch fine-tuning experience
+- Kubernetes and CI/CD
+- Strong communication skills

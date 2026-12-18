@@ -1,0 +1,12 @@
+Data Analyst
+
+Requirements:
+- 1-3 years of experience in SQL and data analysis
+- Strong statistics and hypothesis testing
+- Data visualization with Tableau or Power BI
+- Excel and Python (Pandas)
+- Building ETL pipelines with Airflow
+
+Preferred:
+- Spark / Databricks
+- Communication with business stakeholders

@@ -1,0 +1,21 @@
+Alex Sample — Machine Learning Engineer (fictional sample resume)
+
+SUMMARY
+M.Tech student in Artificial Intelligence with hands-on experience building machine learning
+models for IT operations. Strong in Python, statistics and explainable AI.
+
+SKILLS
+Python, SQL, Pandas, NumPy, scikit-learn, XGBoost, PyTorch, SHAP, Matplotlib, Git, Docker, FastAPI
+
+PROJECTS
+- Built an incident ticket classifier using TF-IDF and logistic regression (NLP) that routes tickets
+  with 90% accuracy; deployed as a Streamlit app with CI on GitHub Actions.
+- Predicted SLA breaches for IT service tickets with gradient boosting and explained predictions
+  with SHAP, improving early-warning recall by 18%.
+- Detected anomalies in server metrics using isolation forest for time series data.
+
+EDUCATION
+M.Tech, Artificial Intelligence (in progress)
+B.Tech, Computer Science
+
+Strong communication and teamwork; presented findings to cross-functional stakeholders.

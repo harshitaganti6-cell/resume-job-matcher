@@ -1,0 +1,17 @@
+Machine Learning Engineer — AIOps Team
+
+We are looking for an ML Engineer to build models that predict and prevent IT incidents.
+
+Requirements:
+- 1+ years of experience with Python and SQL
+- Solid understanding of machine learning and model evaluation
+- Experience with scikit-learn or XGBoost
+- Familiarity with NLP for text classification
+- Experience deploying models with Docker and REST APIs
+- Version control with Git
+
+Nice to have:
+- Explainable AI (SHAP, LIME)
+- Experience with AWS or Azure
+- MLOps tools such as MLflow
+- Kubernetes
